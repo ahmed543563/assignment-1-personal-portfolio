@@ -1,0 +1,179 @@
+/* Container */
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+/* Start Header */
+.Header {
+  background-color: rgb(22, 43, 100);
+  margin-bottom: 40px;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.Header h1 {
+  color: white;
+}
+
+.Header h3 {
+  color: rgb(156, 192, 240);
+}
+
+.Header button {
+  color: white;
+  background-color: rgb(42, 76, 116);
+  margin: 0 5px;
+  padding: 8px;
+  border: 1px solid rgb(92, 115, 141);
+  border-radius: 20px;
+}
+
+/* End Header */
+
+/* Start About */
+
+.About {
+  background-color: rgb(248, 246, 246);
+  margin: 30px 0;
+  padding: 25px;
+}
+
+.About h2 {
+  color: rgb(22, 43, 100);
+}
+
+hr {
+  border: 1px solid rgb(203, 221, 243);
+}
+
+.About img {
+  width: 50%;
+  border-radius: 50%;
+}
+
+.About table tr th {
+  color: rgb(33, 42, 53);
+}
+
+span {
+  color: rgb(145, 188, 253);
+}
+
+.About a {
+  color: white;
+  background-color: rgb(20, 76, 197);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* End About */
+
+/* Start Skills */
+
+.skills {
+  background-color: rgb(248, 246, 246);
+  margin: 30px 0;
+  padding: 25px;
+}
+
+.skills h2 {
+  color: rgb(22, 43, 100);
+}
+
+.skills p {
+  color: rgb(33, 42, 53);
+}
+
+.skills tr th {
+  color: rgb(8, 65, 170);
+}
+
+.skills tr td {
+  color: rgb(33, 42, 53);
+}
+
+/* End Skills */
+
+/* Start Experience */
+
+.Experience {
+  background-color: rgb(248, 246, 246);
+  margin: 30px 0;
+  padding: 25px;
+}
+
+.Experience h2 {
+  color: rgb(22, 43, 100);
+}
+
+.SFD {
+  background-color: rgb(230, 230, 230);
+  margin: 30px 0;
+  padding: 25px;
+  border-left: 5px solid rgb(22, 43, 100);
+  border-radius: 10px;
+}
+
+table tr td .p {
+  color: rgb(33, 42, 53);
+}
+
+.Tech {
+  color: rgb(8, 65, 170);
+}
+
+.Experience img {
+  width: 10%;
+  border: 1px solid rgb(203, 221, 243);
+  border-radius: 10px;
+}
+
+.FED {
+  background-color: rgb(230, 230, 230);
+  margin: 30px 0;
+  padding: 25px;
+  border-left: 5px solid rgb(22, 43, 100);
+  border-radius: 10px;
+}
+
+.Digit {
+  color: rgb(8, 65, 170);
+}
+/* End Experience */
+
+/* Start Contact */
+
+.Contact {
+  color: white;
+  background-color: rgb(22, 43, 100);
+  margin-bottom: 40px;
+  padding: 20px 20px;
+  border-radius: 10px;
+}
+
+.Contact a {
+  color: white;
+  background-color: rgb(42, 76, 116);
+  margin: 0 5px;
+  padding: 8px;
+  border: 1px solid rgb(92, 115, 141);
+  border-radius: 8px;
+}
+
+/* End Contact */
+
+/* Start Footer */
+
+footer {
+  background-color: rgb(14, 20, 29);
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+footer p {
+  color: white;
+}
